@@ -13,6 +13,7 @@ https://angular.io/docs/ts/latest/guide/appmodule.html
 
 https://material.angular.io/components
 https://www.youtube.com/watch?v=sRSnftoUpxg
+https://medium.com/covalent-ui/angular-material-2-theme-tutorial-2f7e6c344006#.ft3p6ouar
 
 https://github.com/typicode/json-server#install
 

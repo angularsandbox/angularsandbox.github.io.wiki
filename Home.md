@@ -20,4 +20,5 @@ https://github.com/typicode/json-server#install
 https://help.github.com/articles/troubleshooting-github-pages-builds/
 https://help.github.com/articles/adding-a-jekyll-theme-to-your-github-pages-site/
 
+(noTS) http://voidcanvas.com/scaffold-and-make-hello-world-with-angularjs-2-typescript-and-plain-javascript/
 (A1) https://scotch.io/tutorials/creating-a-single-page-todo-app-with-node-and-angular
